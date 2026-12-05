@@ -1,17 +1,19 @@
 window.GAME_UPDATE_LOGS = [
     {
         version: "Development.0.0.17",
-        date: "2026-11-19T00:00:00+08:00",
+        date: "2026-12-06T01:04:00+08:00",
         type: "dev",
         changes: [
-            "Add Grace Station, Hung Hom Station, Hung Hom North Station",
+            "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration",
             "Add H03-02",
             "Update Driver Cab Control",
-            "Update H02-02, H03, LRT01-01, LRT01-02, L01, L02, L03, L04, L06, T01, T02, T03",
+            "Update SPDP",
+            "Update Signs",
             "Update Pantograph 4.0",
             "Update Coupling System",
             "Update HKRW Logo",
-            "Reduce 'while' lopp"
+            "Reduce 'while' lopp",
+            "SPD, TCP Undergrounded"
         ]
     },
     {
