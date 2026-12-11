@@ -5,13 +5,16 @@ window.GAME_UPDATE_LOGS = [
         type: "dev",
         changes: [
             "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration",
-            "Add H03-02",
+            "Add H03-02, H04-01",
             "Update Driver Cab Control",
             "Update SPDP",
             "Update Signs",
             "Update Pantograph 4.0",
+            "Update Bogie 4.0",
             "Update Coupling System",
             "Update HKRW Logo",
+            "Update PSD, APG",
+            "Update HUH, SPDP Track Layout Diagram"
             "Reduce 'while' lopp",
             "SPD, TCP Undergrounded"
         ]
