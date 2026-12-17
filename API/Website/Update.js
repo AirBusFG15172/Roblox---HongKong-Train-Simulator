@@ -1,7 +1,7 @@
 window.GAME_UPDATE_LOGS = [
     {
         version: "Development.0.0.17",
-        date: "2026-12-06T01:04:00+08:00",
+        date: "2026-12-18T00:23:00+08:00",
         type: "dev",
         changes: [
             "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration, Exeter North Station",
