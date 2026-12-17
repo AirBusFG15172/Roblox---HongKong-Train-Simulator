@@ -4,7 +4,7 @@ window.GAME_UPDATE_LOGS = [
         date: "2026-12-06T01:04:00+08:00",
         type: "dev",
         changes: [
-            "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration",
+            "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration, Exeter North Station",
             "Add H03-02, H04-01",
             "Update Driver Cab Control",
             "Update SPDP",
