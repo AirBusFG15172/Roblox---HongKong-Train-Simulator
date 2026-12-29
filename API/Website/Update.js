@@ -1,21 +1,23 @@
 window.GAME_UPDATE_LOGS = [
     {
         version: "Development.0.0.17",
-        date: "2026-12-18T00:23:00+08:00",
+        date: "2026-12-30T01:48:00+08:00",
         type: "dev",
         changes: [
-            "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration, Exeter North Station",
+            "Add Grace Station, Hung Hom Station, Hung Hom North Station, Austin Stration, Exeter East Station, Exeter Station, Exeter West Station",
             "Add H03-02, H04-01",
             "Update Driver Cab Control",
-            "Update SPDP",
+            "Update SPDP, TCP",
             "Update Signs",
             "Update Pantograph 4.0",
             "Update Bogie 4.0",
             "Update Coupling System",
             "Update HKRW Logo",
             "Update PSD, APG",
-            "Update HUH, SPDP Track Layout Diagram"
+            "Update Signal System 4.0",
+            "Update HUH, SPDP, EXE, OCP Track Layout Diagram",
             "Reduce 'while' lopp",
+            "Reduce Script Count",
             "SPD, TCP Undergrounded"
         ]
     },
