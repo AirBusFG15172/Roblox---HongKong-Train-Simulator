@@ -8,8 +8,8 @@ local RankData = {
     --
     SubDeveloper = {},
 
-    -- (shan3378)
-    Tester = {--[[5283950250]]}
+    -- (shan3378), RP866Bus
+    Tester = {--[[5283950250,]] 5766267485}
 }
 
 return RankData
